@@ -1,0 +1,13 @@
+name: model_generator
+description: Gera models Dart para classes marcadas com @useModel.
+version: 0.1.0
+publish_to: none
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  analyzer: ^13.3.0
+  args: ^2.7.0
+  dart_style: ^3.1.14
+  path: ^1.9.1
+  yaml: ^3.1.4

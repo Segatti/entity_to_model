@@ -1,0 +1,2 @@
+entity_directory: domain/entities
+model_directory: data/models
